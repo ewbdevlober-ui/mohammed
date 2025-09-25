@@ -1,0 +1,95 @@
+
+      
+        .container{
+            background-color: rgb(1, 74, 64);
+                
+            border-radius: 50px;
+            overflow: hidden;
+         
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+        
+            
+            }
+        .content {
+            display: flex;
+            justify-content: space-around;
+            padding: 90px;
+            flex-wrap: wrap;
+         
+            background-color: rgb(18, 44, 47);
+            
+          
+
+        }
+    
+
+        .card{
+            background-color: rgb(24, 42, 55);
+            border-radius: 35px;
+            box-shadow: 0 5px 15px rgba(48, 41, 41, 0.1);
+            margin: 19px;
+            transition: transform 0.3s ease;
+            width: 30%;
+            min-width: 250px;
+            text-align: center;
+            border-bottom-left-radius: 30px;
+            border-top-right-radius: 30px;
+            border-bottom-right-radius: 5px;
+            border-top-left-radius: 4px;
+            border-top:  3px solid rgb(35, 63, 78);
+            border-style: solid dashed;
+        
+        }
+        .card video{
+            width: 70%;
+            height: auto;
+            border-bottom: 3px solid rgb(9, 136, 195);
+            margin: 10px;
+            border-bottom-left-radius: 30px;
+            border-top-right-radius: 30px;
+            border-bottom-right-radius: 5px;
+            border-top-left-radius: 4px;
+            border-top:  3px solid rgb(8, 88, 87);
+            border-style: solid ridge;
+        }
+        .card h2 {
+            margin: 15px 0;
+            color: rgb(0, 0, 0);
+            border-radius: 50%;
+            background-color: rgb(34, 129, 176);
+            border-style: groove;
+            
+        }
+
+        .card p {
+            padding: 0 15px 5px;
+            line-height:1.5;
+            border-radius: 30%;
+            background-color: rgb(1, 106, 191);
+            font-size: 25px;
+            border-style:  double;
+            color:rgb(171, 179, 189);
+        }
+
+        .card:hover {
+            transform: translateY(-15px);
+        }
+        
+        .title{
+            background-color: rgb(40, 157, 229);
+            border-radius: 10%;
+           text-align: center;
+           font-size: 50px;
+          
+        }
+        .title:hover{
+            color: rgb(7, 128, 164);
+            background-color: rgb(35, 35, 4);
+        }
+        
+        .footer{
+            font-size: 50px;
+            text-align: center;
+        }

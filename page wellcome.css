@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    font-size: 25px;
+}
+
+header .continure{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 20px;
+    background-color: rgb(24, 12, 12);
+    color: white;
+    padding-top: 25px;
+    padding-bottom: 10px;
+   
+}
+
+header .continure .logo img{
+    width: 150px;
+    height: 70px;
+}
+header .continure nav .link{
+    margin-right: 40px;
+    margin-top: 25px;
+}
+   
+header .continure nav .link ul li{
+    display: inline-block;
+    padding-left: 20px;
+    padding-right: 20px;
+    text-transform: capitalize;
+}
+header .continure nav .link ul li a{
+    text-decoration: none;
+    color: rgb(231, 213, 213);
+    
+   
+}
+header .continure nav .link ul li a::before{
+    content: "";
+    position: absolute;
+    bottom: -8px;
+    height: 3px;
+    background-color: whitesmoke;
+    transition:all .5s ease-in-out ;
+}
+
+
+header .continure .icon .figure {
+    transform: translateY(5px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-end;
+
+    
+}
+header .continure .icon {
+    display: none;
+}
+
+header .continure .icon .figure span:nth-child(2){
+    width: 15px;
+}
+header .continure .icon:hover .figure span:nth-child(2){
+    width: 30px;
+}
+
+            body {
+                background-color: rgba(3, 54, 101, 0.682); 
+                background-image:url("logo2.png");
+                background-repeat: no-repeat;
+                background-size: cover; 
+            }
+            h1{
+                color:rgba(22, 131, 28, 0.663);
+                font-size: 55px;
+            }

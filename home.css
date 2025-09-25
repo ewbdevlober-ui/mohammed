@@ -1,0 +1,61 @@
+*{
+    margin: 0;
+}
+
+section .continure .subcontinure{
+    display: flex;
+    flex-wrap: wrap;
+
+}
+section .continure .subcontinure .desc{
+    width: 50%;
+ 
+    height: 400px;
+    display: flex;
+    background-color: rgba(61, 54, 5, 0.658);
+    align-items: center;
+}
+
+section .continure .subcontinure .desc h2{
+    font-size: 40px;
+    margin-left: 30px;
+    width: 270px;
+    text-transform: capitalize;
+}
+section .continure .subcontinure .desc h2::first-letter{
+    font-size: 60;
+    color: rgba(250, 250, 15, 0.925);
+}
+section .continure .subcontinure .photo{
+    width: 500%;
+
+}
+section .continure .subcontinure .photo{
+    width: 50%;
+    float: right;
+    overflow: hidden;
+    height: 400px;
+    transition-duration: 0.5s;
+    transition-timing-function: ease-in-out;
+}
+.continure .subcontinure .photo img{
+    transition-duration: 1s;
+}
+.continure .subcontinure .photo img:hover{
+    transform:rotate(2deg) scale(1.1,1.1);
+}
+
+section .continure .subcontinure .photo img{
+    width: 100%;
+}
+.s{
+   flex-direction: row-reverse;
+}
+
+@media (max-width:705px) {
+    section .continure .subcontinure .desc{
+        width: 100%;
+        height: 250px;
+    }
+    
+}

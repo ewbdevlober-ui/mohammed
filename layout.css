@@ -1,0 +1,65 @@
+div {
+    
+    
+    color: rgb(10, 25, 24);
+    font-size: xx-large;
+
+    text-transform: uppercase;
+    text-align: center;
+    padding: 20px;
+    margin: 5px;
+    
+}
+
+.header {
+    margin-bottom: 1px;
+    border-start-start-radius: 250px;
+    border-start-end-radius: 250px;
+    background-color: rgb(10, 218, 221);
+}
+
+
+
+.middle {
+    background-color: rgb(221, 221, 12);
+    display: flex;
+    height: 50%;
+    background-color: initial;
+    border: initial;
+    margin: initial;
+    padding: initial;
+}
+
+.leftside {
+    background-color: rgb(14, 246, 227);
+    width: 25%;
+    
+
+}
+
+
+.main {
+    background-color: rgb(13, 247, 212);
+    width: 60%;
+    background-image: url("logo2.png");
+    background-position: center;
+    background-size: 250px;
+    background-repeat: no-repeat;
+    background-size: contain;
+
+}
+
+
+
+.footer {
+    background-color: rgb(8, 232, 232);
+    border-end-start-radius: 30px;
+    border-end-end-radius: 30px;
+}
+
+
+.leftside{
+   
+    direction: ltr;
+
+}

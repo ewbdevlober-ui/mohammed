@@ -1,0 +1,70 @@
+
+section .container .subcontainer{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+section .container .subcontainer article{
+    width: calc(97%/3);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: rgb(187, 187, 187);
+    height: 450px;
+    margin-bottom: 20px;
+    transition-duration: .5s;
+
+}
+
+section .container .subcontainer article p{
+    font-size: 40px;
+    text-align: center;
+    /*text-transform: capitalize;*/
+}
+section .container .subcontainer article .image {
+    width: 90%;
+    height: 100%;
+    
+    margin-top: 10px;
+    transform-style: preserve-3d;
+    transition-duration: 2s;
+}
+section .container .subcontainer article .image:hover{
+    transform: rotateY(-180deg);
+    
+}
+
+section .container .subcontainer article .image img{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    backface-visibility: hidden;
+
+}
+
+section .container .subcontainer article .image .parent{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+   /* z-index: -1;*/
+    transform: rotateY(180deg);
+    backface-visibility: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+section .container .subcontainer article .image .parent div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    height: 50%;
+    background-color: rgb(0, 0, 0,.6);
+}
+section .container .subcontainer article .image .parent div button{
+    width: 100px;
+    height: 30px;
+}
